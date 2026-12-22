@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Jasim Qayum</h1>
-<h3 align="center">Web Developer | Frontend Developer</h3>
+<h3 align="center">Web Developer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jasim52&label=Profile%20Views&color=399f83&style=flat" />
